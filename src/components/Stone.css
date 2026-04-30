@@ -1,0 +1,30 @@
+.stone{
+    width: 11.3vw;
+}
+.stones{
+    width: 80vw;
+}
+@media screen and (max-width : 1025px) {
+    .wood{
+        width: 17vw;
+    }
+    .stone{
+        width: 17vw;
+    }
+}
+@media screen and (max-width : 426px) {
+    .wood{
+        width: 35vw;
+    }
+    .stone{
+        width: 35vw;
+    }
+}
+@media screen and (max-width : 321px) {
+    .wood{
+        width: 72vw;
+    }
+    .stone{
+        width: 72vw;
+    }
+}

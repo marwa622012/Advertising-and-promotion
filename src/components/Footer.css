@@ -1,0 +1,38 @@
+.footer{
+    background: linear-gradient(to top,rgb(124, 181, 0) ,white);
+}
+.footer-img{
+    width: 7vw !important;
+    height: 9vh !important;
+}
+.rights{
+    font-size: 12px;
+}
+li{
+    list-style: none;
+}
+.top{
+    border-radius: 50%;
+    padding: 0;
+    border: 0;
+    height: 45px;
+    width: 45px;
+    position: fixed;
+    background-color: white ;
+    bottom: 2vh;
+    right: 1vw;
+    color:  rgb(124, 181, 0);
+}
+@media screen and (min-width : 320px) {
+    .footer-img{
+        width: 42vw !important;
+        height: 15vh;
+    }
+}
+@media screen and (min-width: 1440px) {
+    .footer-img{
+        width: 12vw !important;
+        height: 10vh;
+    }
+}
+

@@ -1,0 +1,10 @@
+.img-3{
+    width: 10vw;
+    height: 17vh;
+    margin-top: 10vh !important;
+}
+@media screen and (max-width : 769px) {
+    .img-3{
+        width: 20vw !important;
+    }
+}
