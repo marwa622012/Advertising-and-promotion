@@ -1,0 +1,39 @@
+.logo{
+    width: 13vw !important;
+    height: 3.6vh !important;
+    margin-right: 15%;
+    margin-left: 2vw !important;
+}
+.nav{
+    background:rgb(0, 0, 0,0.8);
+    width: 100%;
+    position: fixed;
+    top: 0;
+    color: white;
+    z-index: 100;
+}
+.nav-1{
+    color: white !important;
+}
+.nav-1:hover{
+    scale: 1.1;
+}
+.deep{
+    color: white;
+}
+.dropdown-item:hover{
+    background-color: transparent !important;
+    scale: 1.1;
+}
+
+@media screen and (max-width: 1200px) {
+    .logo{
+        width: 23vw !important;
+    }
+}
+
+@media screen and (max-width: 426px) {
+    .logo{
+        width: 33vw !important;
+    }
+}

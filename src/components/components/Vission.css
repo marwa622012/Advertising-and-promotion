@@ -1,0 +1,22 @@
+/* about-image2 is shared with Overview.css; kept here too so this
+   page is styled correctly even if Overview.css hasn't loaded yet */
+.about-image2{
+    width: 30vw !important;
+    height: 30vh;
+    margin-left: 14vw;
+}
+
+@media screen and (max-width: 1025px) {
+    .about-image2{
+        width: 42vw !important;
+        margin-left: 4vw;
+    }
+}
+
+@media screen and (max-width: 769px) {
+    .about-image2{
+        width: 90vw !important;
+        height: 28vh;
+        margin-left: 0;
+    }
+}

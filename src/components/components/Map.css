@@ -1,0 +1,12 @@
+.map{
+    height: 40vh !important;
+    margin-bottom: 15vh;
+    margin-left: 8vw !important;
+}
+
+@media screen and (max-width: 769px) {
+    .map{
+        margin-left: 3vw !important;
+        margin-bottom: 8vh;
+    }
+}

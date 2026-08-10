@@ -1,0 +1,22 @@
+.about-image{
+    width: 27vw !important;
+    height: 35vh;
+    margin-top: 7vh;
+    margin-left: 5vw;
+}
+
+@media screen and (max-width: 1025px) {
+    .about-image{
+        width: 40vw !important;
+        height: 32vh;
+    }
+}
+
+@media screen and (max-width: 769px) {
+    .about-image{
+        width: 90vw !important;
+        height: 30vh;
+        margin-top: 2vh;
+        margin-left: 0;
+    }
+}

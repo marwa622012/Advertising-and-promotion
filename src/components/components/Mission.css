@@ -1,0 +1,19 @@
+.about-imagee{
+    width: 29vw !important;
+    height: 33vh !important;
+}
+
+@media screen and (max-width: 1025px) {
+    .about-imagee{
+        width: 42vw !important;
+        height: 30vh !important;
+    }
+}
+
+@media screen and (max-width: 769px) {
+    .about-imagee{
+        width: 88vw !important;
+        height: 28vh !important;
+        margin-left: 0 !important;
+    }
+}

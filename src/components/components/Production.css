@@ -1,0 +1,27 @@
+.img-4{
+    width: 20vw;
+    height: 45vh;
+    margin-left: 7vw;
+}
+.test{
+    top: 293vh;
+    left: 50vw;
+}
+
+@media screen and (max-width: 769px) {
+    .img-4{
+        width: 40vw !important;
+        height: 32vh !important;
+        margin-left: 4vw;
+        margin-top: 2vh;
+    }
+}
+
+@media screen and (max-width : 376px) {
+    .img-4{
+        width: 60vw !important;
+        height: 28vh !important;
+        margin-left: 0;
+        margin-top: 10vh;
+    }
+}

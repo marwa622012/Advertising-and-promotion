@@ -1,0 +1,22 @@
+.form{
+    margin-left: 8vw !important;
+}
+.submit{
+    width: 10vw;
+    min-width: 140px;
+    background-color: rgb(36, 36, 36);
+    color:  rgb(255, 255, 255);
+}
+.message{
+    height: 20vh;
+}
+
+@media screen and (max-width: 769px) {
+    .form{
+        margin-left: 2vw !important;
+        margin-right: 2vw !important;
+    }
+    .submit{
+        width: 100%;
+    }
+}

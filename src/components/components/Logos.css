@@ -1,0 +1,25 @@
+.logo-icon{
+    width: 6vw;
+    height: 9vh;
+}
+.logos{
+    height: 23vh;
+    cursor: pointer;
+}
+
+@media screen and (max-width: 769px) {
+    .logo-icon{
+        width: 16vw;
+        height: 7vh;
+    }
+    .logos{
+        height: 18vh;
+    }
+}
+
+@media screen and (max-width: 426px) {
+    .logo-icon{
+        width: 22vw;
+        height: 6vh;
+    }
+}

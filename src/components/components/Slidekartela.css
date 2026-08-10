@@ -1,0 +1,26 @@
+body{
+    margin: 0;
+    padding: 0;
+    max-width: 100vw !important;
+    overflow-x: hidden;
+}
+.kartela-2{
+    height: 80vh !important;
+    object-fit: cover;
+}
+.logo-3{
+    margin-left: 25vw;
+    margin-top: 30vh;
+}
+
+@media screen and (max-width: 769px) {
+    .kartela-2{
+        height: 45vh !important;
+    }
+}
+
+@media screen and (max-width: 426px) {
+    .kartela-2{
+        height: 35vh !important;
+    }
+}

@@ -1,0 +1,38 @@
+.wood{
+    width: 7.5vw;
+    height: 25vh;
+}
+.wood-1{
+    width: 17vw;
+    height: 25vh;
+}
+.wooden{
+    margin-left: 9vw;
+}
+
+@media screen and (max-width : 1025px) {
+    .wooden{
+        margin-left: 3vw;
+    }
+    .wood{
+        width: 17vw;
+    }
+}
+
+@media screen and (max-width : 426px) {
+    .wood{
+        width: 35vw;
+    }
+    .wood-1{
+        width: 35vw;
+    }
+}
+
+@media screen and (max-width : 321px) {
+    .wood{
+        width: 77vw;
+    }
+    .wood-1{
+        width: 77vw;
+    }
+}

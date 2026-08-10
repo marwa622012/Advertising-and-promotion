@@ -1,0 +1,18 @@
+.image{
+    width: 6vw;
+    height: 28vh;
+}
+
+@media screen and (max-width: 769px) {
+    .image{
+        width: 10vw;
+        height: 22vh !important;
+    }
+}
+
+@media screen and (max-width: 426px) {
+    .image{
+        width: 16vw;
+        height: 18vh !important;
+    }
+}

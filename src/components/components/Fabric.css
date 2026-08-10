@@ -1,0 +1,28 @@
+.fabric{
+    margin-left: 8vw;
+}
+.wood{
+    width: 7.5vw;
+    height: 25vh;
+}
+
+@media screen and (max-width : 1025px) {
+    .fabric{
+        margin-left: 3vw;
+    }
+    .wood{
+        width: 17vw;
+    }
+}
+
+@media screen and (max-width : 426px) {
+    .wood{
+        width: 35vw;
+    }
+}
+
+@media screen and (max-width : 321px) {
+    .wood{
+        width: 77vw;
+    }
+}

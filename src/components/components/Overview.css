@@ -1,0 +1,47 @@
+.over-head{
+    color: black;
+}
+.over-head:hover{
+    background-color: black !important;
+    color: white !important;
+    width: fit-content;
+}
+.over-down{
+    color: black;
+    margin-left: 60vw !important;
+    font-size: 25px;
+}
+.over-para{
+    font-size: 20px;
+}
+.about-image2{
+    width: 30vw !important;
+    height: 30vh;
+    margin-left: 14vw;
+
+}
+
+@media screen and (max-width: 1025px) {
+    .about-image2{
+        width: 42vw !important;
+        margin-left: 4vw;
+    }
+    .over-down{
+        margin-left: 40vw !important;
+    }
+}
+
+@media screen and (max-width: 769px) {
+    .about-image2{
+        width: 90vw !important;
+        height: 28vh;
+        margin-left: 0;
+    }
+    .over-para{
+        font-size: 17px;
+    }
+    .over-down{
+        font-size: 17px !important;
+        margin-left: 0 !important;
+    }
+}
